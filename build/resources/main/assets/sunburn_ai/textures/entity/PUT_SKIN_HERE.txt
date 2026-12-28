@@ -1,0 +1,1 @@
+Place your 64x64 operator skin PNG here named shadow_company_ii.png
